@@ -1,0 +1,6 @@
+metric_per_user,control,free_delivery,difference,ci_low,ci_high
+night_orders,0.6501,0.7467,0.0966,0.067,0.1262
+day_orders,3.4213,3.4539,0.0326,-0.026,0.0912
+total_orders,4.0714,4.2006,0.1292,0.0635,0.1949
+margin_before_store_cost_rs,371.8357,364.3706,-7.465,-13.772,-1.158
+prelaunch_orders,3.4141,3.4076,-0.0065,-0.0648,0.0517
